@@ -342,12 +342,6 @@ Le 22 décembre 2026, Alexis a transmis un retour de test effectué sur un Mac A
 
 Ces tests complètent les premiers essais sur Ubuntu. Ils ne permettent pas de conclure à une exécution ARM64 native (le mode d'exécution n'a pas été précisé), ni à une validation du GPU ou de toutes les architectures matérielles.
 
-## 12. Références
-
-- TP Microservices with Docker — CY Tech, ING3-HPDA, 2026–2027.
-- Document `ai4industry-prerequis-informatiques.pdf`.
-- Documentation officielle Docker : https://docs.docker.com/
-- Documentation officielle Jupyter : https://docs.jupyter.org/
 
 ## 13. Auteurs
 
