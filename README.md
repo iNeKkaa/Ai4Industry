@@ -8,7 +8,6 @@ L'objectif est de préparer un environnement de développement Python pour **AI4
 
 L'environnement utilise Docker afin de permettre à plusieurs étudiants de travailler avec les mêmes bibliothèques et les mêmes versions.
 
-Le code est développé sur l'ordinateur de l'étudiant, puis exécuté dans un conteneur Docker grâce à un volume partagé.
 
 ## 2. Technologies utilisées
 
@@ -359,5 +358,3 @@ Projet réalisé dans le cadre du TP de Cloud for Data Analytics — CY Tech.
 ## 14. Rapport du TP
 
 Le [compte rendu PDF](docs/Compte_rendu_AI4Industry_2027.pdf) présente les choix de l'environnement Docker, les tests effectués et les limites identifiées.
-
-Le dépôt de livraison est [iNeKkaa/Ai4Industry](https://github.com/iNeKkaa/Ai4Industry), branche `main`. Pour la traçabilité, cette version reprend la branche `feature/ai4industry-python310`, au commit `3bb61ba287a6d7d6ee493346b972d4523a8955b7` du [dépôt de travail du groupe](https://github.com/Poireaultn/AI4Industry).
