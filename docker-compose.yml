@@ -1,0 +1,17 @@
+services:
+  dev:
+    build:
+      context: .
+
+    image: ai4industry-dev:1.0
+    container_name: ai4industry-dev
+
+    working_dir: /workspace
+
+    volumes:
+      - ./src:/workspace
+
+    ports:
+      - "127.0.0.1:8888:8888"
+
+    command: sleep infinity
